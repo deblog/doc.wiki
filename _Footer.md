@@ -1,1 +1,1 @@
-`_javascript <3`
+`_typescript <3`

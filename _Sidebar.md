@@ -7,8 +7,8 @@
 # Support
  + [intro](https://github.com/deblog/doc/wiki/Support)
  + [jest]()
- + [eslint]()
- + [eslintignore]()
- + [prettier]()
- + [tsconfig]()
+ + [eslint](<https://github.com/deblog/doc/wiki/Support#setting-eslint>)
+ + [eslintignore](<https://github.com/deblog/doc/wiki/Support#setting-eslint-ignore>)
+ + [prettier](<https://github.com/deblog/doc/wiki/Support#setting-prettier>)
+ + [tsconfig](<https://github.com/deblog/doc/wiki/Support#setting-typescript>)
 

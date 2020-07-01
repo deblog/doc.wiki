@@ -1,7 +1,3 @@
-## Support
-
-
-
 ### Setting Eslint 
 
 **.eslintrc.json**

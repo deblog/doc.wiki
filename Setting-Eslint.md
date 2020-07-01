@@ -1,5 +1,3 @@
-# Setting Eslint 
-
 **.eslintrc.json**
 
 ```json

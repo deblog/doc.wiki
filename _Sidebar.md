@@ -6,9 +6,9 @@
  + [intro](<https://github.com/deblog/doc/wiki/deblog>)
 # Support
  + [intro](https://github.com/deblog/doc/wiki/Support)
- + [jest]()
- + [eslint](<https://github.com/deblog/doc/wiki/Support#setting-eslint>)
- + [eslintignore](<https://github.com/deblog/doc/wiki/Support#setting-eslint-ignore>)
- + [prettier](<https://github.com/deblog/doc/wiki/Support#setting-prettier>)
- + [tsconfig](<https://github.com/deblog/doc/wiki/Support#setting-typescript>)
+ + [jest](<https://github.com/deblog/doc/wiki/Setting-TDD-Jest>)
+ + [eslint](<https://github.com/deblog/doc/wiki/Setting-Eslint>)
+ + [eslintignore](<https://github.com/deblog/doc/wiki/Setting-Eslint-Ignore>)
+ + [prettier](<https://github.com/deblog/doc/wiki/Setting-Prettier>)
+ + [tsconfig](<https://github.com/deblog/doc/wiki/Setting-Typescript>)
 
